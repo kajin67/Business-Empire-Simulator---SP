@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\kaja\\Desktop\\Business Empire Simulator\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj": {}
+    "C:\\Users\\kaja\\Desktop\\Business Empire Simulator - SP\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj": {}
   },
   "projects": {
-    "C:\\Users\\kaja\\Desktop\\Business Empire Simulator\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj": {
+    "C:\\Users\\kaja\\Desktop\\Business Empire Simulator - SP\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj",
+        "projectUniqueName": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator - SP\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj",
         "projectName": "BusinessEmpireSimulator",
-        "projectPath": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj",
+        "projectPath": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator - SP\\BusinessEmpireSimulator\\BusinessEmpireSimulator.csproj",
         "packagesPath": "C:\\Users\\kaja\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator\\BusinessEmpireSimulator\\obj\\",
+        "outputPath": "C:\\Users\\kaja\\Desktop\\Business Empire Simulator - SP\\BusinessEmpireSimulator\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\kaja\\AppData\\Roaming\\NuGet\\NuGet.Config"

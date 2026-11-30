@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BusinessEmpireSimulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f98b4f53adf40199cc1d862f8507ec11ad520c24")]
 [assembly: System.Reflection.AssemblyProductAttribute("BusinessEmpireSimulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BusinessEmpireSimulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
